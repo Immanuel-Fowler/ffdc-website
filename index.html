@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Focus Development Center</title>
+<meta name="claude:search" content="A test website for a family education nonprofit, with programs, events, volunteering, giving and contact sections. Visitors browse youth programs and family services, filter them by type, and open a contact form to enroll, volunteer or ask a question. It is a clean white, teal, green and red single-page site with a sticky header and rounded cards, like a modern nonprofit landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.6 5.2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<p class="testnote">Test site for review. Forms here don't send anything yet.</p>
+
+<header class="site-head" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#hero" aria-label="Family Focus Development Center, home"><img src="logo.png" alt="Family Focus Development Center: Educate, Develop, Transform"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#events">Events</a>
+      <a href="#involved">Get Involved</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-red" type="button" data-donate><svg><use href="#i-heart"/></svg>Donate Now</button>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg><use href="#i-menu"/></svg></button>
+  </div>
+  <nav class="drawer wrap" id="drawer" aria-label="Mobile">
+    <a href="#about">About Us</a>
+    <a href="#services">Our Services</a>
+    <a href="#events">Events</a>
+    <a href="#involved">Get Involved</a>
+    <a href="#contact">Contact</a>
+    <button class="btn btn-red" type="button" data-donate><svg><use href="#i-heart"/></svg>Donate Now</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill pill-teal">Family Focus Development Center, Wilmington, DE</span>
+      <h1><span class="t">Educate.</span> <span class="g">Develop.</span> <span class="r">Transform.</span></h1>
+      <p class="lead">At the <b>Family Focus Development Center</b>, we offer coaching, enrichment programs and support groups to help families grow stronger through education.</p>
+      <div class="ctas">
+        <a class="btn btn-teal" href="#services">Explore our programs<svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-outline-red" href="#involved"><svg><use href="#i-heart"/></svg>Support our mission</a>
+      </div>
+      <div class="facts">
+        <span><svg><use href="#i-check"/></svg>Programs for grades 1 to 12</span>
+        <span><svg><use href="#i-check"/></svg>Parent and family coaching</span>
+        <span><svg><use href="#i-check"/></svg>Virtual sessions</span>
+      </div>
+    </div>
+    <div class="hero-art">
+    <div class="orbit" aria-hidden="true">
+      <div class="ring a"></div><div class="ring b"></div>
+      <div class="card"><img src="logo.png" alt=""></div>
+      <div class="badge e"><i>E</i><div><b>Educate</b><span>Tutoring and enrichment</span></div></div>
+      <div class="badge d"><i>D</i><div><b>Develop</b><span>Goal setting and coaching</span></div></div>
+      <div class="badge tr"><i>T</i><div><b>Transform</b><span>Families and community</span></div></div>
+    </div>
+    <p class="tagline">Strong families make strong communities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="head">
+      <span class="pill pill-teal">Who we are</span>
+      <h2>Nurturing families. Strengthening communities.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>The <strong>Family Focus Development Center (FFDC)</strong> is a nonprofit organization that provides educational support and family coaching to encourage healthy community building.</p>
+        <p>Co-founders Charles Denrod Fowler, Ph.D., M.Ed., and Sansei Fowler, MD, MPH, MMCi, FAAP, DABOM, have a vision to mobilize and unify the hidden potential that often lies dormant within low-income, minority communities. The center's goal is to serve as a resource that connects community organizations, so that services can be better used to meet the needs of families.</p>
+        <p>We place the unique needs of each family at the center of our model. We believe that <strong>strong families make strong communities</strong>.</p>
+        <div class="founders">
+          <div class="person"><img class="avatar" src="charles.jpg" alt="Charles D. Fowler" width="56" height="56"><div><h4>Charles D. Fowler, Ph.D., M.Ed.</h4><p>Co-Founder and Center Director</p></div></div>
+          <div class="person"><img class="avatar" src="sansei.jpg" alt="Sansei Fowler" width="56" height="56"><div><h4>Sansei Fowler, MD, MPH, MMCi, FAAP, DABOM</h4><p>Co-Founder</p></div></div>
+        </div>
+      </div>
+      <div class="mission">
+        <h3>Our mission</h3>
+        <p>FFDC's mission is to provide supplemental education and life skills coaching to encourage and strengthen families.</p>
+        <p>Our goal is to help students and families build a <strong>positive self-image</strong> by focusing on personal, social and academic growth. We use a growth mindset and create opportunities to nurture the full potential within individuals and the communities they belong to.</p>
+        <p>We believe that <strong>education leads to development, which results in transformation</strong>.</p>
+        <div class="slogan"><i></i>Educate • Develop • Transform</div>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><div class="k" style="background:var(--red-light);color:var(--red)">E</div><h3>Educate</h3><p>Supplemental education for students: enrichment, tutoring support and coaching toward academic goals.</p></div>
+      <div class="pillar"><div class="k" style="background:var(--green-light);color:var(--green)">D</div><h3>Develop</h3><p>Personal, social and academic growth through goal setting, a growth mindset and life skills coaching.</p></div>
+      <div class="pillar"><div class="k" style="background:var(--teal-light);color:var(--teal)">T</div><h3>Transform</h3><p>Stronger families and communities, with FFDC connecting families to the services around them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="pill pill-green">Our services</span>
+      <h2>Programs for students and families</h2>
+      <p>All youth programs are educational and interactive. Our coaches also work with families, because families strengthen each other.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter programs">
+      <button type="button" data-f="all" aria-pressed="true">All programs</button>
+      <button type="button" data-f="youth" aria-pressed="false">Youth programs</button>
+      <button type="button" data-f="family" aria-pressed="false">Family services</button>
+    </div>
+    <div class="cards" id="cards">
+      <article class="svc" data-cat="youth">
+        <div><span class="pill pill-teal">Youth program</span></div>
+        <h3>KidsConnect Virtual Enrichment Program (VEP)</h3>
+        <p>Students join peers for a fun, educational time as they sharpen their academic skills and learn tips for getting the most out of school.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Grades 3 to 5</span><span><svg><use href="#i-clock"/></svg>Virtual sessions</span></div>
+      </article>
+      <article class="svc" data-cat="youth">
+        <div><span class="pill pill-teal">Youth program</span></div>
+        <h3>Academic Tutoring Support</h3>
+        <p>Limited tutoring support is available for students in grades 1 through 8.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Grades 1 to 8</span><span><svg><use href="#i-clock"/></svg>Limited spots</span></div>
+      </article>
+      <article class="svc" data-cat="youth">
+        <div><span class="pill pill-teal">Youth program</span></div>
+        <h3>Student Coaching</h3>
+        <p>Parents and students receive coaching support to help them set and reach their academic and personal goals.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Grades 2 to 12, with parents</span></div>
+      </article>
+      <article class="svc" data-cat="family">
+        <div><span class="pill pill-green">Family service</span></div>
+        <h3>Virtual Parent Learning Community (PLC)</h3>
+        <p>Parents join educational workshops and conversations, sharing tips with each other on ways to help students get the most out of school.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Parents and guardians</span><span><svg><use href="#i-clock"/></svg>Virtual sessions</span></div>
+      </article>
+      <article class="svc" data-cat="family">
+        <div><span class="pill pill-green">Family service</span></div>
+        <h3>Family Coaching</h3>
+        <p>Families receive coaching support and strategies on ways to help students reach their full potential.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Whole families</span></div>
+      </article>
+      <article class="svc" data-cat="family">
+        <div><span class="pill pill-red">Coming soon</span></div>
+        <h3>Education and Wellness Workshops</h3>
+        <p>Topics include financial literacy, health and wellness, fitness, and leadership building.</p>
+        <div class="meta"><span><svg><use href="#i-users"/></svg>Youth, adults and families</span></div>
+      </article>
+    </div>
+    <div class="flyers">
+      <a href="https://img1.wsimg.com/blobby/go/ca15694f-0623-4084-af68-0c0b845413ee/downloads/virtual%20support%20group%20for%20parents%20and%20youth.pdf?ver=1661706198313"><svg><use href="#i-file"/></svg>Flyer: Virtual support group for parents and youth (PDF)</a>
+      <a href="https://img1.wsimg.com/blobby/go/ca15694f-0623-4084-af68-0c0b845413ee/downloads/FREE%20Family%20Coaching%20Available.pdf?ver=1661706198314"><svg><use href="#i-file"/></svg>Flyer: Free family coaching (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="head">
+      <span class="pill pill-teal">Events</span>
+      <h2>Past events</h2>
+      <p>Programs and events FFDC has hosted.</p>
+    </div>
+    <div class="ev"><span class="when">Mondays, Sep 19 to Oct 24, 2022</span><p><b>KidsConnect Virtual Enrichment Program.</b> 6:00 to 7:15 pm on Zoom, for grades 3 to 5.</p></div>
+    <div class="ev"><span class="when">Select Mondays, fall 2022</span><p><b>Virtual Parent Learning Community.</b> 7:15 to 8:15 pm on Zoom. FFDC teachers and parents discuss notable Black history of interest to youth.</p></div>
+    <div class="ev"><span class="when">Fall and spring 2021</span><p><b>KidsConnect and the Parent Learning Community.</b> Monday evening sessions on Zoom.</p></div>
+    <div class="ev"><span class="when">Mar 4 to 5, 2021</span><p><b>Do More 24 Delaware.</b> A 24-hour day of giving for Delaware nonprofits. <a href="https://www.domore24delaware.org/fundraisers/family-focus-development-center">FFDC's fundraiser page</a></p></div>
+  </div>
+</section>
+
+<section id="involved">
+  <div class="wrap">
+    <div class="head">
+      <span class="pill pill-red">Get involved</span>
+      <h2>Make an impact</h2>
+      <p>FFDC relies on volunteers and donors to help families and youth reach their educational goals.</p>
+    </div>
+    <div class="involve">
+      <div class="box vol">
+        <h3>Volunteer today</h3>
+        <p style="color:var(--gray)">We look for role models who want to help young people and families reach their goals.</p>
+        <div class="roles">
+          <span><svg><use href="#i-check"/></svg>Teacher</span>
+          <span><svg><use href="#i-check"/></svg>Academic coach</span>
+          <span><svg><use href="#i-check"/></svg>Tutor</span>
+          <span><svg><use href="#i-check"/></svg>Sports coach</span>
+        </div>
+        <a class="btn btn-teal" href="https://docs.google.com/forms/d/e/1FAIpQLSc2hmtOoKZKqaLqKz7aBx4WcfRZqu1f3Zjhszmflpt9h9ky_g/viewform" target="_blank" rel="noopener">Yes, I'm interested<svg><use href="#i-arrow"/></svg></a>
+        <p class="formnote">Opens our sign-up form. Pick "Volunteer Sign Up" as your area of interest.</p>
+      </div>
+      <div class="box give">
+        <h3>Support our cause</h3>
+        <p>Your donation helps families and youth reach their educational goals.</p>
+        <ul class="ways">
+          <li class="way"><span class="tag">Venmo</span><b>@FamilyFocusDevpCenter</b></li>
+          <li class="way"><span class="tag">Cash App</span><b>$FamilyFocusDevp</b></li>
+          <li class="way"><span class="tag">By check</span><b>Payable to Family Focus Development Center, mailed to 1113 B Street, Wilmington, DE 19801</b></li>
+        </ul>
+        <button class="btn btn-white" type="button" data-donate><svg style="color:var(--red)"><use href="#i-heart"/></svg>Donate with PayPal or card</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="pill pill-teal">Our team</span>
+      <h2>Meet our team</h2>
+    </div>
+    <div class="team">
+      <div class="person"><img class="avatar" src="charles.jpg" alt="Charles D. Fowler" width="56" height="56"><div><h4>Charles D. Fowler, Ph.D., M.Ed.</h4><p>President, Co-Founder and Center Director</p></div></div>
+      <div class="person"><img class="avatar" src="sansei.jpg" alt="Sansei Fowler" width="56" height="56"><div><h4>Sansei Fowler, MD, MPH, MMCi, FAAP, DABOM</h4><p>Board Vice President, Co-Founder and Volunteer</p></div></div>
+      <div class="person"><div class="avatar">TH</div><div><h4>Thomas Hughes</h4><p>Board Treasurer and Volunteer</p></div></div>
+      <div class="person"><div class="avatar">AM</div><div><h4>Aditya McDuffy, LL.M., Esq.</h4><p>Board Secretary and Volunteer</p></div></div>
+      <div class="person"><div class="avatar">JM</div><div><h4>Jamar Money</h4><p>Board Director and Volunteer</p></div></div>
+      <div class="person"><div class="avatar">MM</div><div><h4>Moriel McDuffy, Ph.D.</h4><p>Board Director and Volunteer</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="pill pill-green">Get in touch</span>
+      <h2 style="font-size:clamp(30px,4vw,42px);margin:16px 0 12px">Let us help</h2>
+      <p style="color:var(--gray)">To learn more about our programs or to enroll, send us a message. We'll get back to you as soon as we can.</p>
+      <div class="info">
+        <div><i style="background:var(--teal-light);color:var(--teal)"><svg><use href="#i-pin"/></svg></i><span><h4>Location</h4><p>1113 B Street<br>Wilmington, DE 19801</p></span></div>
+        <div><i style="background:var(--green-light);color:var(--green)"><svg><use href="#i-phone"/></svg></i><span><h4>Phone</h4><p>302-834-8461</p></span></div>
+        <div><i style="background:var(--red-light);color:var(--red)"><svg><use href="#i-mail"/></svg></i><span><h4>Email</h4><p>thefamilyfocuscenter@gmail.com</p></span></div>
+        <div><i style="background:var(--teal-light);color:var(--teal)"><svg><use href="#i-clock"/></svg></i><span><h4>Hours</h4><p>Monday to Friday, 8 am to 5 pm<br>Saturday by appointment only<br>Sunday closed</p></span></div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Enroll or ask a question</h3>
+      <p>Send us a message through our contact form to enroll, volunteer or ask a question.</p>
+      <ul class="steps">
+        <li><span>1</span>Open the form and add your name, email and phone number.</li>
+        <li><span>2</span>Choose your area of interest.</li>
+        <li><span>3</span>Tell us which program you're asking about, and we'll get back to you.</li>
+      </ul>
+      <a class="btn btn-teal" href="https://docs.google.com/forms/d/e/1FAIpQLSc2hmtOoKZKqaLqKz7aBx4WcfRZqu1f3Zjhszmflpt9h9ky_g/viewform" target="_blank" rel="noopener">Open the contact form<svg><use href="#i-arrow"/></svg></a>
+      <p class="formnote">The form opens in a new tab on Google Forms.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-chip"><img src="logo.png" alt="Family Focus Development Center"></span>
+        <p style="font-size:15px;max-width:340px">Supplemental education and life skills coaching that strengthens families in Wilmington, Delaware.</p>
+        <div class="tags"><span>Nonprofit</span><span>Educate • Develop • Transform</span></div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Our Services</a></li><li><a href="#events">Events</a></li><li><a href="#involved">Get Involved</a></li></ul></div>
+      <div><h4>Visit</h4><ul><li>1113 B Street</li><li>Wilmington, DE 19801</li><li>302-834-8461</li><li>Mon to Fri, 8 am to 5 pm</li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.facebook.com/127440335561660">Facebook</a></li><li><a href="https://www.instagram.com/familyfocuscenter">Instagram</a></li><li><a href="https://www.twitter.com/familyfocusdvlp">Twitter / X</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© Family Focus Development Center. All rights reserved.</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<div class="modal" id="donateModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="donateTitle" aria-describedby="donateText">
+    <div class="modal-icon"><svg><use href="#i-heart"/></svg></div>
+    <h3 id="donateTitle">Donations are temporarily disabled</h3>
+    <p id="donateText">Online giving isn't available right now. Please check back soon. Thank you for wanting to support Family Focus Development Center.</p>
+    <button class="btn btn-teal" type="button" id="donateClose">Close</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
