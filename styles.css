@@ -203,7 +203,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-col
 @media(max-width:900px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.foot-grid{grid-template-columns:minmax(0,1fr)}}
 
-.testnote{background:#fff7d6;color:#5b4500;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
