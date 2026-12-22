@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Family Focus Development Center</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  var map={"about-us": "about", "about": "about", "our-services": "services", "services": "services", "kidsconnect": "services", "virtual-plc": "services", "volunteers": "involved", "volunteer": "involved", "donate-now": "involved", "donate": "involved", "events": "events", "contact-us": "contact", "contact": "contact"};
+  var slug=location.pathname.toLowerCase().replace(/^\/+|\/+$/g,"").split("/")[0].replace(/\.html?$/,"");
+  if(map[slug]){location.replace("/#"+map[slug]);}
+})();
+</script>
+<style>
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1f2d3a;background:#f0f7f8;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}
+main{max-width:520px}
+img{width:220px;height:auto;margin-bottom:24px}
+h1{color:#0a5c66;font-size:28px;margin:0 0 12px}
+p{color:#5a6b7c;line-height:1.6;margin:0 0 24px}
+a.btn{display:inline-block;background:#0a5c66;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600}
+a.btn:hover{background:#07434b}
+</style>
+</head>
+<body>
+<main>
+<img src="/logo.png" alt="Family Focus Development Center">
+<h1>We couldn't find that page</h1>
+<p>Our website has a new look, and some old pages have moved. Everything about our programs, events, volunteering and contact details is on our home page.</p>
+<a class="btn" href="/">Go to the home page</a>
+</main>
+</body>
+</html>

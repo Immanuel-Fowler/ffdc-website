@@ -26,3 +26,10 @@ Then visit http://localhost:8000.
 - The contact and volunteer buttons open FFDC's Google Form in a new tab.
 - Online donations are turned off for now: the Donate buttons show a "temporarily disabled" message.
 - The site can be hosted on any static host, such as GitHub Pages.
+
+## Search engines (SEO)
+
+- `index.html` has the page title, description, canonical address, sharing tags (Open Graph and Twitter) and schema.org details for Google.
+- `robots.txt` and `sitemap.xml` tell search engines what to crawl. Submit the sitemap in Google Search Console.
+- Old addresses from the previous site (for example `/about-us`, `/our-services`, `/volunteers`, `/donate-now`, `/contact-us`) have small pages that send visitors to the matching section of the home page. `404.html` does the same for any other old link and shows a friendly "page not found" message otherwise.
+- `favicon.ico`, `favicon.svg` and `apple-touch-icon.png` are the browser and phone icons. `og-image.png` is the picture shown when the site is shared.
